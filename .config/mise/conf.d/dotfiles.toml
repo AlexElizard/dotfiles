@@ -3,6 +3,7 @@ dotfiles.root = "~/.dotfiles"  # ~ = $HOME on Linux, %USERPROFILE% on Windows
 dotfiles.default_mode = "copy"
 
 [dotfiles]
+"~/.agents/skills" = { mode = "copy" }
 "~/.config/containers" = { mode = "copy" }
 "~/.config/fastfetch" = { mode = "copy" }
 "~/.config/ghostty" = { mode = "copy" }

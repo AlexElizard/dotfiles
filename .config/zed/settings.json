@@ -42,7 +42,7 @@
       "provider": "openai-subscribed",
       "model": "gpt-6.2-sol",
       "enable_thinking": true,
-      "effort": "low",
+      "effort": "medium",
     },
   },
   "auto_install_extensions": {
