@@ -8,12 +8,59 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "agent": {
-    "default_profile": "ask",
+    "default_profile": "write",
     "default_model": {
       "provider": "openai-subscribed",
-      "model": "gpt-6.2-astra",
+      "model": "gpt-6.2-sol",
       "enable_thinking": true,
       "effort": "high",
+    },
+    "profiles": {
+      "plan-mode": {
+        "name": "Plan Mode",
+        "default_model": {
+          "provider": "openai-subscribed",
+          "model": "gpt-6.2-astra",
+          "enable_thinking": true,
+          "effort": "high",
+        },
+        "tools": {
+          "list_directory": true,
+          "find_path": true,
+          "grep": true,
+          "read_file": true,
+          "go_to_definition": true,
+          "find_references": true,
+          "diagnostics": true,
+          "fetch": true,
+          "skill": true,
+          "list_agents_and_models": true,
+          "spawn_agent": true,
+          // edit_file cannot create a plan; /plan-mode scopes these writes to the plan.
+          "create_directory": true,
+          "write_file": true,
+          "edit_file": true,
+          "terminal": false,
+        },
+        "enable_all_context_servers": false,
+        "context_servers": {
+          "context7": {
+            "tools": { "resolve-library-id": true, "query-docs": true },
+          },
+        },
+      },
+      "write": {
+        "name": "Write",
+        "default_model": {
+          "provider": "openai-subscribed",
+          "model": "gpt-6.2-sol",
+          "enable_thinking": true,
+          "effort": "high",
+        },
+        // Keep the built-in execution tools, but never start a third main thread.
+        "tools": { "create_thread": false },
+        "enable_all_context_servers": true,
+      },
     },
     "inline_assistant_model": {
       "provider": "openai-subscribed",
@@ -36,7 +83,7 @@
     },
     "auto_compact": {
       "enabled": true,
-      "threshold": "85%",
+      "threshold": "80%",
     },
     "subagent_model": {
       "provider": "openai-subscribed",
