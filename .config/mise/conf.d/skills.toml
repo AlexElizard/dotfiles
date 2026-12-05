@@ -1,0 +1,24 @@
+[settings.skills]
+auto_sync = true
+dir = "~/.agents/skills"
+prune = true
+
+[skills.code-review]
+source = "github:mattpocock/skills"
+path = "skills/engineering/code-review"
+
+[skills.codebase-design]
+source = "github:mattpocock/skills"
+path = "skills/engineering/codebase-design"
+
+[skills.diagnosing-bugs]
+source = "github:mattpocock/skills"
+path = "skills/engineering/diagnosing-bugs"
+
+[skills.grilling]
+source = "github:mattpocock/skills"
+path = "skills/productivity/grilling"
+
+[skills.system-design]
+source = "github:anthropics/knowledge-work-plugins"
+path = "engineering/skills/system-design"
