@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "opencode": {
+      "type": "registry",
+    },
+  },
   "agent": {
     "default_profile": "write",
     "default_model": {
@@ -49,8 +54,8 @@
           },
         },
       },
-      "write": {
-        "name": "Write",
+      "execute-mode": {
+        "name": "Execute Mode",
         "default_model": {
           "provider": "openai-subscribed",
           "model": "gpt-6.2-sol",
